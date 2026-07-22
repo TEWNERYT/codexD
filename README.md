@@ -45,3 +45,12 @@ This repository deliberately distinguishes verified public documentation from pr
 
 ## Safe dependency policy
 Do not store commercial installers, `.aex` binaries, cracked software, paid templates, license files, or copied manuals. For every project that depends on a third-party plugin, add a shot-level dependency note, render-machine requirement, and built-in/prerender fallback.
+
+
+## Repository rescan and canonical-topic policy
+Before this rebuild, the repository contained two large canonical mirrors: `after-effects-scripting-guide-master/` for scripting/object-model details and `after-effects-expression-reference-master/` for expression details. This knowledge-base layer does not replace those mirrors. It summarizes production usage and links back to canonical references so the repository keeps one canonical source per detailed API topic.
+
+Canonical ownership:
+- Detailed scripting API signatures: `after-effects-scripting-guide-master/docs/`.
+- Detailed expression signatures: `after-effects-expression-reference-master/docs/`.
+- Production summaries, plugin policies, workflow recipes, and prompt templates: the top-level `docs/`, `knowledge/`, `workflows/`, `cheatsheets/`, `best_practices/`, `references/`, `examples/`, `tutorials/`, and `prompts/` folders.

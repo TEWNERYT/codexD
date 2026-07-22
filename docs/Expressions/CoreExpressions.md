@@ -5,6 +5,19 @@
 This page is a concise, original summary. It intentionally links to official or license-compatible sources and avoids redistributing installers, binaries, paid assets, templates, or long copyrighted text. If an official parameter/API detail is not public, this page says so instead of guessing.
 
 
+
+## Canonical local expression references
+Use this file for production recipes; use these existing pages for exact signatures and details.
+
+| Expression topic | Canonical local reference | Production note |
+|---|---|---|
+| `wiggle()`, `loopIn()`, `loopOut()`, `valueAtTime()` | `after-effects-expression-reference-master/docs/objects/property.md` | Excellent for procedural motion, loops, trails, and offsets; keep parameters exposed on controls. |
+| `linear()`, `ease()`, `easeIn()`, `easeOut()` | `after-effects-expression-reference-master/docs/general/interpolation.md` | Use for controller remapping and safe value normalization. |
+| `seedRandom()`, `random()` | `after-effects-expression-reference-master/docs/general/random-numbers.md` | Seed deterministic templates to avoid frame-to-frame surprises. |
+| `time` and globals | `after-effects-expression-reference-master/docs/general/global.md` | Prefer explicit timing controls and markers for reusable templates. |
+| Text/source rectangles | `after-effects-expression-reference-master/docs/text/sourcetext.md` and text docs | Useful for responsive boxes, captions, and social typography. |
+| Camera/layer space | `after-effects-expression-reference-master/docs/layer/layer-space-transforms.md` and camera docs | Use for look-at rigs, parallax, and 2D/3D conversions. |
+
 Primary references: Adobe expression examples (<https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-examples/expression-examples.html>) and the community expression reference mirrored under `after-effects-expression-reference-master/`.
 
 ## Core functions

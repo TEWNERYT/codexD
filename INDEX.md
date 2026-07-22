@@ -2,6 +2,9 @@
 
 Complete map of the After Effects 2026 knowledge base.
 
+## Duplicate-topic scan result
+The latest rescan found the existing `after-effects-scripting-guide-master/` and `after-effects-expression-reference-master/` mirrors as canonical detailed API references. New top-level documentation is intentionally positioned as production synthesis and does not edit or fork those reference pages.
+
 ## Usage order
 1. Read `README.md` for repository policy and safe dependency rules.
 2. Use Adobe and expression docs before plugin pages.

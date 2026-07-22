@@ -5,6 +5,23 @@
 This page is a concise, original summary. It intentionally links to official or license-compatible sources and avoids redistributing installers, binaries, paid assets, templates, or long copyrighted text. If an official parameter/API detail is not public, this page says so instead of guessing.
 
 
+
+## Canonical local reference links
+Use these existing repository pages for exact object members; use this file for production guidance and guardrails.
+
+| Topic | Canonical local reference | Production note |
+|---|---|---|
+| Application | `after-effects-scripting-guide-master/docs/general/application.md` | Use `app` for project access, undo groups, scheduling, dialogs, version checks, and global script coordination. |
+| Project | `after-effects-scripting-guide-master/docs/general/project.md` | Validate open project, active item, selection, import paths, and save state before mutation. |
+| CompItem | `after-effects-scripting-guide-master/docs/item/compitem.md` | Treat layer collections as 1-indexed and timing-sensitive; collect references before reordering/deleting. |
+| Layer/AVLayer | `after-effects-scripting-guide-master/docs/layer/layer.md`, `after-effects-scripting-guide-master/docs/layer/avlayer.md` | Use source/type checks and match names; avoid relying on localized layer/effect display names. |
+| Property/PropertyGroup | `after-effects-scripting-guide-master/docs/property/property.md`, `after-effects-scripting-guide-master/docs/property/propertygroup.md` | Validate `propertyValueType`, dimensions, keyframe counts, and expression-enabled state before writing. |
+| TextDocument | `after-effects-scripting-guide-master/docs/text/textdocument.md` | Read-modify-write source text style data and test font behavior on the target AE version. |
+| RenderQueue | `after-effects-scripting-guide-master/docs/renderqueue/renderqueue.md` | Verify render/output module templates because user template names are environment-specific. |
+| MarkerValue | `after-effects-scripting-guide-master/docs/other/markervalue.md` | Use markers as non-destructive automation cues and dependency notes. |
+| Preferences | `after-effects-scripting-guide-master/docs/other/preferences.md` | Avoid changing user preferences unless the script is explicitly a setup utility. |
+| Built-in effect match names | `after-effects-scripting-guide-master/docs/matchnames/effects/firstparty.md` | Prefer verified match names over UI names; gracefully fail if unavailable. |
+
 Primary references: Adobe Help scripting overview (<https://helpx.adobe.com/after-effects/desktop/automate-in-after-effects/automate-animation/scripts.html>) and the community-maintained After Effects Scripting Guide (<https://ae-scripting.docsforadobe.dev/>), which is mirrored in this repository under `after-effects-scripting-guide-master/`.
 
 ## Application
